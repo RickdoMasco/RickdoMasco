@@ -2,13 +2,13 @@
 RickdoMasco@github --------------------------------------------------------------------
 OS: ....................................... Windows, Linux
 Uptime: ................................... 23 years
-Host: ..................................... MAT Rovereto (AFP, Software & Cybersecurity)
+Host: ..................................... MAT Rovereto, AFP Software & Cybersecurity
 Role: ..................................... Back-end developer intern @ FBK
-Project: .................................. AAC (scc-digitalhub/AAC), IAM with OAuth 2.0 / OIDC
+Project: .................................. AAC, IAM with OAuth 2.0 / OpenID Connect
 IDE: ...................................... VSCode
 
 Languages.Programming: .................... Java, TypeScript, JavaScript, C++
-Frameworks & Libs: ........................ Spring Boot, Spring Security, Angular, React
+Frameworks & Libs: ........................ Spring Boot & Security, Angular, React
 Languages.Computer: ....................... SQL (PostgreSQL)
 Tools: .................................... Git, Docker, GitHub Actions, Maven, Gradle
 Languages.Real: ........................... Italian, English (B2)
