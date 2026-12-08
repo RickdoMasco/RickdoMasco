@@ -2,14 +2,16 @@
 RickdoMasco@github --------------------------------------------------------------------
 OS: ....................................... Windows, Linux
 Uptime: ................................... 23 years
-Host: ..................................... IT Student
-Role: ..................................... Internship - Backend Developer
+Host: ..................................... MAT Rovereto (AFP, Software & Cybersecurity)
+Role: ..................................... Back-end developer intern @ FBK
+Project: .................................. AAC (scc-digitalhub/AAC), IAM with OAuth 2.0 / OIDC
 IDE: ...................................... VSCode
 
-Languages.Programming: .................... Java, C++, JavaScript
-Frameworks & Libs: ........................ React, Spring Boot
-Languages.Computer: ....................... SQL
-Languages.Real: ........................... Italian, English
+Languages.Programming: .................... Java, TypeScript, JavaScript, C++
+Frameworks & Libs: ........................ Spring Boot, Spring Security, Angular, React
+Languages.Computer: ....................... SQL (PostgreSQL)
+Tools: .................................... Git, Docker, GitHub Actions, Maven, Gradle
+Languages.Real: ........................... Italian, English (B2)
 
 Hobbies.Software: ......................... Open Source, Game Modding
 
